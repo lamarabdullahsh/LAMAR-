@@ -1,0 +1,136 @@
+/* 1. Global Settings */
+body {
+    font-family: Arial, sans-serif; 
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* 2. Header Styles */
+header {
+    background-color: #1a2a6c;
+    color: #ffffff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px; 
+}
+
+header img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%; 
+    border: 5px solid #ffffff;
+    margin-top: 15px;
+    object-fit: cover;
+}
+
+/* 3. Navigation Styles */
+nav ul {
+    background-color: #333; 
+    padding: 10px 0;
+    margin: 20px 0 0 0;
+    list-style-type: none; 
+}
+
+nav ul li {
+    display: inline; 
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none; 
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #f39c12; 
+}
+
+/* 4. Layout & Sections */
+main {
+    width: 80%; 
+    margin: 20px auto; 
+}
+
+section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd; /* تم حذف العلامة المائلة الزائدة هنا */
+}
+
+h2 {
+    color: #1a2a6c;
+    border-bottom: 2px solid #1a2a6c;
+    padding-bottom: 5px;
+}
+
+/* 5. Project Cards using Flexbox */
+.project-card {
+    display: flex; 
+    background-color: #fafafa;
+    padding: 15px;
+    border: 1px solid #eee;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.project-card img {
+    width: 200px;
+    height: auto;
+    margin-right: 20px; 
+    border: 1px solid #ccc;
+}
+
+/* 6. Footer Styles */
+footer {
+    background-color: #1a2a6c;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    clear: both;
+}
+
+.social-links a {
+    color: #f39c12;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* 7. Responsive Design (Media Queries) */
+
+/* Laptop screens (992px) */
+@media screen and (max-width: 992px) {
+    main {
+        width: 90%;
+    }
+}
+
+/* Tablet screens (768px) */
+@media screen and (max-width: 768px) {
+    .project-card {
+        flex-direction: column; 
+        text-align: center;
+    }
+    .project-card img {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
+
+/* Mobile screens (576px) */
+@media screen and (max-width: 576px) {
+    nav ul li {
+        display: block; 
+        margin: 10px 0;
+    }
+    header h1 {
+        font-size: 24px;
+    }
+}
